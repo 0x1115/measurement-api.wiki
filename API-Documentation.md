@@ -1,6 +1,5 @@
-> Note: The API Documentation follows [API Blueprint](https://github.com/apiaryio/api-blueprint) and [MSON](https://github.com/apiaryio/mson) specifications. This page is rendered from our original [.apib](https://github.com/0x1115/measurement-api/blob/master/api-description.apib) via Markdown.  
-> Consider browsing [apiary online documentation](http://docs.measurement.apiary.io) for a better preview
-___
+> Note: The API Documentation follows [API Blueprint](https://github.com/apiaryio/api-blueprint) and [MSON](https://github.com/apiaryio/mson) specifications. This page is rendered from our original [.apib](https://github.com/0x1115/measurement-api/blob/master/api-description.apib) via Markdown. Consider browsing [apiary online documentation](http://docs.measurement.apiary.io) for a better preview
+
 
 FORMAT: 1A
 
