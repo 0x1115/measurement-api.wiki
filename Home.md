@@ -1,9 +1,9 @@
 # Measurement API Documentation
 
 ## Resources
-- [Authentication](../Authentication)
-- [API Documentation](../API-Documentation)
-- [Getting started](../Getting-started)
+- [Authentication](./Authentication)
+- [API Documentation](./API-Documentation)
+- [Getting started](./Getting-started)
 
 ## Installation
 ```bash
