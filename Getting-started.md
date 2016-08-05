@@ -8,6 +8,9 @@ Using your credentials to generate the first token by navigating to `/web/setup`
 
 ## Authentication
 See [Authentication](https://github.com/0x1115/measurement-api/wiki/Authentication)
+
 ## Create a device
+See [Creating a device](https://github.com/0x1115/measurement-api/wiki/API-Documentation#create-a-device-post)
 
 ## Push a measurement
+*Coming soon*
