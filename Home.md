@@ -1,4 +1,10 @@
 # Measurement API Documentation
+
+## Resources
+- [Authentication](../Authentication)
+- [API Documentation](../API-Documentation)
+- [Getting started](../Getting-started)
+
 ## Installation
 ```bash
 git clone https://github.com/0x1115/measurement-api.git && cd measurement-api
